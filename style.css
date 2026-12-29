@@ -35,8 +35,6 @@ article + article { margin-top: 42px; }
 .resources { margin-top: 3px; word-spacing: 3px; }
 .resources a, time { word-spacing: normal; }
 article p { margin-bottom: 0; }
-#patent h2 { margin-bottom: 18px; }
-#patent p { margin-top: 4px; }
 @media (max-width: 680px) {
   body { font-size: 15px; line-height: 1.45; }
   main { padding: 0 14px 24px; }
