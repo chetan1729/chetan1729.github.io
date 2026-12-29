@@ -30,8 +30,6 @@
         <p>I earned my B.Tech. in Electrical Engineering from Delhi Technological University with a CGPA of 9.15/10. I was one of 10 students in my graduating class to receive the Government of India’s Central Sector Top Class Education Scholarship.</p>
 
         <nav id="contact" aria-label="Contact and profiles">
-          <a href="mailto:chetanprakash157@gmail.com">Personal email</a>
-          <span aria-hidden="true">/</span>
           <a href="https://www.linkedin.com/in/prakashchetanofficial/">LinkedIn</a>
           <span aria-hidden="true">/</span>
           <a href="https://github.com/chetan1729">GitHub</a>
@@ -64,17 +62,6 @@
         </div>
       </article>
 
-      <article id="optigpt">
-        <a class="figure" href="images/optigpt.svg">
-          <img src="images/optigpt.svg" width="240" height="150" alt="Zero-shot HellaSwag accuracy rose from 24.83% to 30.27% over 19,072 training steps.">
-        </a>
-        <div>
-          <h3><a href="https://github.com/chetan1729/optiGPT">optiGPT — Pretraining a 124M-Parameter Language Model</a></h3>
-          <div class="resources"><time datetime="2026-01">January 2026</time> / <a href="https://github.com/chetan1729/optiGPT" aria-label="optiGPT code">code</a> / <a href="https://github.com/chetan1729/optiGPT/tree/main/plots" aria-label="optiGPT training curves">training curves</a></div>
-          <p>I built a decoder-only transformer and pretrained it on FineWeb-Edu in about 12 hours using four RTX 3090 GPUs. I used PyTorch DistributedDataParallel, FlashAttention, and mixed precision. On HellaSwag, the model achieved 30.27% zero-shot accuracy, compared with 29.45% for the GPT-2 baseline of the same size.</p>
-        </div>
-      </article>
-
       <article id="directrix">
         <a class="figure" href="images/directrix.svg">
           <img src="images/directrix.svg" width="240" height="150" alt="Gemma-2B ranked the human-preferred answer higher in 622 of 1,000 held-out pairs.">
@@ -83,6 +70,17 @@
           <h3><a href="https://github.com/chetan1729/directrix">Directrix — Direct Preference Optimization for Gemma-2B</a></h3>
           <div class="resources"><time datetime="2026-02">February 2026</time> / <a href="https://github.com/chetan1729/directrix" aria-label="Directrix code">code</a> / <a href="https://github.com/chetan1729/directrix/blob/main/logs/validation.log" aria-label="Directrix evaluation results">evaluation</a></div>
           <p>I fine-tuned Gemma-2B on Anthropic’s HH-RLHF dataset using direct preference optimization. I built the training pipeline in JAX and implemented a way to merge LoRA adapters into grouped-query attention weights sharded across two GPUs. On 1,000 held-out response pairs, the model ranked the human-preferred response higher 62.2% of the time.</p>
+        </div>
+      </article>
+
+      <article id="optigpt">
+        <a class="figure" href="images/optigpt.svg">
+          <img src="images/optigpt.svg" width="240" height="150" alt="Zero-shot HellaSwag accuracy rose from 24.83% to 30.27% over 19,072 training steps.">
+        </a>
+        <div>
+          <h3><a href="https://github.com/chetan1729/optiGPT">optiGPT — Pretraining a 124M-Parameter Language Model</a></h3>
+          <div class="resources"><time datetime="2026-01">January 2026</time> / <a href="https://github.com/chetan1729/optiGPT" aria-label="optiGPT code">code</a> / <a href="https://github.com/chetan1729/optiGPT/tree/main/plots" aria-label="optiGPT training curves">training curves</a></div>
+          <p>I built a decoder-only transformer and pretrained it on FineWeb-Edu in about 12 hours using four RTX 3090 GPUs. I used PyTorch DistributedDataParallel, FlashAttention, and mixed precision. On HellaSwag, the model achieved 30.27% zero-shot accuracy, compared with 29.45% for the GPT-2 baseline of the same size.</p>
         </div>
       </article>
     </section>
