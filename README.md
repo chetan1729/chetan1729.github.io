@@ -4,7 +4,7 @@ Personal website: https://chetan1729.github.io
 
 ## Editing
 
-Edit `index.html` to update the biography, links, and styling. No build tools or dependencies are needed. Add a CV PDF or a photograph to this repository and link to it from the page when ready.
+Edit `index.html` to update the biography, links, and project descriptions. No build tools or dependencies are needed. The portrait and project figures live in `images/`. Layout and typography are in `style.css`.
 
 ## Hosting
 

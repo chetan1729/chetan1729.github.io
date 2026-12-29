@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="720" height="450" font-family="Helvetica, Arial, sans-serif" fill="#273746"><title>ImageNet top-1 accuracy</title><rect width="240" height="150" fill="#fff"/>
+<text x="120" y="14" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">ImageNet top-1 accuracy</text>
+<path d="M32 121.0L230 121.0" stroke="#dce4eb" stroke-dasharray="none"/>
+<text x="28" y="124.5" text-anchor="end" font-size="11" fill="#435365" font-weight="normal">30%</text>
+<path d="M32 98.5L230 98.5" stroke="#dce4eb" stroke-dasharray="none"/>
+<text x="28" y="102.0" text-anchor="end" font-size="11" fill="#435365" font-weight="normal">40%</text>
+<path d="M32 76.0L230 76.0" stroke="#dce4eb" stroke-dasharray="none"/>
+<text x="28" y="79.5" text-anchor="end" font-size="11" fill="#435365" font-weight="normal">50%</text>
+<path d="M32 53.5L230 53.5" stroke="#dce4eb" stroke-dasharray="none"/>
+<text x="28" y="57.0" text-anchor="end" font-size="11" fill="#435365" font-weight="normal">60%</text>
+<path d="M32 31.0L230 31.0" stroke="#dce4eb" stroke-dasharray="none"/>
+<text x="28" y="34.5" text-anchor="end" font-size="11" fill="#435365" font-weight="normal">70%</text>
+<text x="32.0" y="136" text-anchor="middle" font-size="11" fill="#435365" font-weight="normal">94k</text>
+<text x="92.9" y="136" text-anchor="middle" font-size="11" fill="#435365" font-weight="normal">98k</text>
+<text x="153.8" y="136" text-anchor="middle" font-size="11" fill="#435365" font-weight="normal">102k</text>
+<text x="230.0" y="136" text-anchor="middle" font-size="11" fill="#435365" font-weight="normal">107k</text>
+<text x="130" y="149" text-anchor="middle" font-size="11" fill="#435365" font-weight="normal">Training step</text>
+<polyline points="32.00,103.29 39.62,102.17 47.23,84.80 54.85,74.04 62.46,63.15 70.08,54.04 73.40,54.51 77.69,53.84 85.31,53.32 92.92,53.34 97.14,55.01 100.54,55.12 108.15,57.37 115.77,55.08 123.38,55.17 131.00,53.52 138.62,49.11 146.23,47.18 153.85,47.99 161.46,46.32 207.15,39.21 214.77,37.73 222.38,38.42 225.40,39.53" stroke="#138275" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<circle cx="214.77" cy="37.73" r="3.3" fill="#138275"/>
+<text x="211.77" y="31.73" text-anchor="end" font-size="12" fill="#138275" font-weight="bold">67.01%</text>
+</svg>

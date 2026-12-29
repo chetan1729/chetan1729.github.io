@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="720" height="450" font-family="Helvetica, Arial, sans-serif" fill="#273746"><title>Preference accuracy</title><rect width="240" height="150" fill="#fff"/>
+<text x="120" y="14" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Preference accuracy</text>
+<defs><pattern id="grid" patternUnits="userSpaceOnUse" width="4.4" height="4.4" x="10" y="27"><rect width="3.6" height="3.6" rx=".7" fill="white"/></pattern><mask id="dots"><rect x="10" y="27" width="220" height="88" fill="url(#grid)"/></mask></defs><g mask="url(#dots)">
+<rect x="10" y="27" width="220" height="88" rx="1" fill="#d4dee8"/>
+<rect x="10" y="27" width="220" height="52.8" rx="1" fill="#206ab7"/>
+<rect x="10" y="79.8" width="96.8" height="4.4" rx="1" fill="#206ab7"/>
+</g>
+<text x="120" y="136" text-anchor="middle" font-size="12" fill="#206ab7" font-weight="bold">622 of 1,000 matched human choices</text>
+</svg>
